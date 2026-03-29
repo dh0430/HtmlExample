@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>우리 게임 정보소</title>
+    <style>
+        /* 기본 스타일 설정 */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+            background-color: #fdfdfd; /* 밝고 깨끗한 배경 */
+            color: #333;
+        }
+
+        /* 헤더: 게임 제목과 메뉴 */
+        header {
+            background-color: #ffeb3b; /* 활기찬 노란색 포인트 */
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 5px solid #333;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #222;
+            text-shadow: 2px 2px #fff;
+        }
+
+        /* 메인 콘텐츠 영역 */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* 카드 섹션: 정보 시각화 */
+        .card {
+            background: white;
+            border: 3px solid #333;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 8px 8px 0px #eee; /* 입체감 있는 그림자 */
+        }
+
+        .card h2 {
+            color: #ff5722; /* 강조색 */
+            border-bottom: 2px dashed #ff5722;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        /* 리스트 스타일 */
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .tag {
+            background: #e1f5fe;
+            color: #01579b;
+            padding: 2px 8px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+        }
+
+        /* 푸터 */
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        /* 버튼 효과 */
+        .btn {
+            display: inline-block;
+            background: #333;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 15px;
+            transition: transform 0.2s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background: #555;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🎮 My Game Universe</h1>
+    <p>우리 게임의 작고 소중한 기록들</p>
+</header>
+
+<div class="container">
+    
+    <section class="card">
+        <h2>게임 소개</h2>
+        <p>이 게임은 일상의 소소한 아이템들로 자신만의 공간을 꾸미고 성장해 나가는 힐링 게임입니다. 모든 그래픽은 정성스러운 <strong>도트 아트(Pixel Art)</strong>로 제작되었습니다.</p>
+        <a href="#" class="btn">자세히 보기</a>
+    </section>
+
+    <section class="card">
+        <h2>최신 소식</h2>
+        <ul>
+            <li>
+                <span>신규 가구 세트 업데이트</span>
+                <span class="tag">NEW</span>
+            </li>
+            <li>
+                <span>레이드 게시판 버그 수정</span>
+                <span class="tag">Patch</span>
+            </li>
+            <li>
+                <span>길드 시스템 개선 예고</span>
+                <span class="tag">Notice</span>
+            </li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>제작 레시피</h2>
+        <p>게임 내에서 얻을 수 있는 재료로 특별한 아이템을 만들어보세요!</p>
+        <div style="background: #f9f9f9; padding: 15px; border-radius: 10px; font-size: 0.9rem;">
+            💡 <strong>Tip:</strong> 특정 가구들은 캐릭터의 능력치를 높여주기도 합니다.
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    &copy; 2026 My Game Team. All rights reserved.
+</footer>
+
+</body>
+</html>
